@@ -1,4 +1,5 @@
 # Architecture
+- Keep the migration redirect in the HTML head with a no-JavaScript refresh fallback and no application entry script so the previous app never renders or loads data.
 - Validate all related query responses before replacing displayed datasets; failed requests must preserve the last successful data and show a retryable error instead of empty totals.
 - Keep password recovery on the public `/reset-password` page and suppress normal login redirects during recovery so email links can complete safely.
 - Update volunteer profile details and deactivate cancelled commitments in the existing central tables; preserve rescue history and prior commitments.

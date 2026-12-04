@@ -1,7 +1,7 @@
 ## Feladatok
 - [x] Kiválasztott biztonsági javítások: kiszivárgott jelszavak ellenőrzése bekapcsolva; mentésfotó feltöltése saját önkéntesmappához kötve, új vizsgálattal ellenőrizve.
 - [x] Három kiválasztott nyilvános olvasási szabály korlátozása: felhasználó jóváhagyta; saját sorokra és bejelentkezett önkéntesekre korlátozva, adatok változatlanul megőrizve.
-- [ ] Régi oldal átirányításának élesítése és nyilvános ellenőrzése.
+- [x] Régi oldal átirányítása élesítve; a nyilvános kezdőlap, /auth és /reset-password az új címre jut, az új oldal megjelenése böngészőben ellenőrizve.
 - [x] E heti adatellenőrzés: 50 profil, 122 vállalás, 474 mentéstörténeti sor; egy vállalás december 1-jén létrejött és december 2-án módosult, profilváltozás és új történeti sor nincs; történeti módosításokhoz nincs updated_at vagy teljes auditnapló.
 - [x] Cloud helyreállt; adatbázis elérhető, profilok, vállalások és mentéstörténet visszaellenőrizve.
 - [x] Helyszínek és mentéstörténet betöltési/hibaállapota és újrapróbálás; hibás válasz nem írja felül a korábbi adatokat. 23 teszt sikeres, tényleges kiesés alatti böngészőpróba telefonon/számítógépen sikeres, nincs megtévesztő üres mentéstörténet, nincs túlcsordulás vagy futási hiba.

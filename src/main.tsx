@@ -1,5 +1,2 @@
-import { createRoot } from "react-dom/client";
-import App from "./App.tsx";
-import "./index.css";
-
-createRoot(document.getElementById("root")!).render(<App />);
+// The document redirects before loading this entry point. Do not mount the old app.
+export {};

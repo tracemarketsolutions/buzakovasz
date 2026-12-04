@@ -1,4 +1,5 @@
 # Architecture
+- Scope direct reads of volunteer profiles, commitments, and history to the authenticated owner; the migrated legacy site must no longer expose these tables publicly.
 - Bind rescue-photo uploads to the authenticated caller's first path segment in storage policy; this preserves public photos while preventing uploads into another volunteer's folder.
 - Redirect all legacy entry paths in the document head and never mount the legacy app; this prevents old content and data requests before navigation to the migrated site.
 - Validate all related query responses before replacing displayed datasets; failed requests must preserve the last successful data and show a retryable error instead of empty totals.

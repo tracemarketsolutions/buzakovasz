@@ -1,7 +1,9 @@
 ## Feladatok
 - [x] Kiválasztott biztonsági javítások: kiszivárgott jelszavak ellenőrzése bekapcsolva; mentésfotó feltöltése saját önkéntesmappához kötve, új vizsgálattal ellenőrizve.
-- [ ] Három kiválasztott nyilvános olvasási szabály korlátozása: jóváhagyás szükséges, mert a közös önkéntesnévsort, vállalásokat és mentéstörténetet elrejtheti az ezeket használó új oldalon.
-- [ ] Üres oldal helyreállítása: Cloud újraaktiválás sikertelen a kimerült Cloud-egyenleg miatt; feltöltés szükséges az adatok és saját előzmények visszaellenőrzéséhez.
+- [x] Három kiválasztott nyilvános olvasási szabály korlátozása: felhasználó jóváhagyta; saját sorokra és bejelentkezett önkéntesekre korlátozva, adatok változatlanul megőrizve.
+- [ ] Régi oldal átirányításának élesítése és nyilvános ellenőrzése.
+- [x] E heti adatellenőrzés: 50 profil, 122 vállalás, 474 mentéstörténeti sor; egy vállalás december 1-jén létrejött és december 2-án módosult, profilváltozás és új történeti sor nincs; történeti módosításokhoz nincs updated_at vagy teljes auditnapló.
+- [x] Cloud helyreállt; adatbázis elérhető, profilok, vállalások és mentéstörténet visszaellenőrizve.
 - [x] Helyszínek és mentéstörténet betöltési/hibaállapota és újrapróbálás; hibás válasz nem írja felül a korábbi adatokat. 23 teszt sikeres, tényleges kiesés alatti böngészőpróba telefonon/számítógépen sikeres, nincs megtévesztő üres mentéstörténet, nincs túlcsordulás vagy futási hiba.
 - [x] Profilaudit: 48 profil, nincs név-, ékezetfüggetlen név- vagy telefonszámduplikáció, nincs régi fiók nélküli profil; vállalások változatlanok.
 - [ ] Az október 16-i egyetlen profil nélküli mentés: a fiókhoz nincs név/telefon, biztos személyazonosság nélkül nem kapcsolható más önkénteshez; önkéntes adatai szükségesek. Két további, még be nem lépett fióknak szintén nincs profilja.

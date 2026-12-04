@@ -1,4 +1,5 @@
 # Architecture
+- Bind rescue-photo uploads to the authenticated caller's first path segment in storage policy; this preserves public photos while preventing uploads into another volunteer's folder.
 - Redirect all legacy entry paths in the document head and never mount the legacy app; this prevents old content and data requests before navigation to the migrated site.
 - Validate all related query responses before replacing displayed datasets; failed requests must preserve the last successful data and show a retryable error instead of empty totals.
 - Keep password recovery on the public `/reset-password` page and suppress normal login redirects during recovery so email links can complete safely.

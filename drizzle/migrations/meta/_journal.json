@@ -15,6 +15,13 @@
       "when": 1792723233236,
       "tag": "0001_archive_actual_rescue_days",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796393585608,
+      "tag": "0002_bind_rescue_photo_uploads_to_volunteer_folder",
+      "breakpoints": true
     }
   ]
 }

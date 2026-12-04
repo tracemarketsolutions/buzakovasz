@@ -1,4 +1,6 @@
 ## Feladatok
+- [x] Kiválasztott biztonsági javítások: kiszivárgott jelszavak ellenőrzése bekapcsolva; mentésfotó feltöltése saját önkéntesmappához kötve, új vizsgálattal ellenőrizve.
+- [ ] Három kiválasztott nyilvános olvasási szabály korlátozása: jóváhagyás szükséges, mert a közös önkéntesnévsort, vállalásokat és mentéstörténetet elrejtheti az ezeket használó új oldalon.
 - [ ] Üres oldal helyreállítása: Cloud újraaktiválás sikertelen a kimerült Cloud-egyenleg miatt; feltöltés szükséges az adatok és saját előzmények visszaellenőrzéséhez.
 - [x] Helyszínek és mentéstörténet betöltési/hibaállapota és újrapróbálás; hibás válasz nem írja felül a korábbi adatokat. 23 teszt sikeres, tényleges kiesés alatti böngészőpróba telefonon/számítógépen sikeres, nincs megtévesztő üres mentéstörténet, nincs túlcsordulás vagy futási hiba.
 - [x] Profilaudit: 48 profil, nincs név-, ékezetfüggetlen név- vagy telefonszámduplikáció, nincs régi fiók nélküli profil; vállalások változatlanok.

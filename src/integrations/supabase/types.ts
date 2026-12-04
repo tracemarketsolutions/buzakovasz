@@ -24,7 +24,6 @@ export type Database = {
           user_id: string
           vezeteknev: string
         }
-        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -56,7 +55,6 @@ export type Database = {
           updated_at: string
           user_id: string
         }
-        ComputedFields: never
         Insert: {
           aktiv?: boolean
           created_at?: string
@@ -98,7 +96,6 @@ export type Database = {
           tipus: string
           user_id: string
         }
-        ComputedFields: never
         Insert: {
           created_at?: string
           het_datuma: string
@@ -142,7 +139,6 @@ export type Database = {
           telefon: string | null
           tipus: string
         }
-        ComputedFields: never
         Insert: {
           cim: string
           created_at?: string
@@ -174,7 +170,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      archive_rescues: { Args: Record<PropertyKey, never>; Returns: number }
+      archive_rescues: { Args: never; Returns: number }
       rescue_day: { Args: { friday: string }; Returns: string }
     }
     Enums: {
